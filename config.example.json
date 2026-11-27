@@ -1,0 +1,11 @@
+{
+    "host": "127.0.0.1",
+    "port": 8000,
+    "routes": {
+        "/": "./index.html",
+        "/route2": "../routefile.html"
+    },
+    "static": {
+        "/static": "../static/"
+    }
+}
